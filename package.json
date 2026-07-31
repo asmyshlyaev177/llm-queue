@@ -5,7 +5,11 @@
   "type": "module",
   "license": "MIT",
   "packageManager": "pnpm@10.26.0",
-  "author": "asmyshlyaev177 <asmyshlyaev177@gmail.com>",
+  "author": {
+    "name": "Aleksandr Smyshliaev",
+    "email": "asmyshlyaev177@gmail.com",
+    "url": "https://asmyshlyaev177.dev"
+  },
   "homepage": "https://github.com/asmyshlyaev177/llm-queue",
   "repository": {
     "type": "git",

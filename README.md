@@ -9,6 +9,7 @@
 [![CI](https://github.com/asmyshlyaev177/llm-queue/actions/workflows/test.yml/badge.svg)](https://github.com/asmyshlyaev177/llm-queue/actions/workflows/test.yml)
 [![node](https://img.shields.io/node/v/llm-queue.svg)](https://www.npmjs.com/package/llm-queue)
 [![license](https://img.shields.io/github/license/asmyshlyaev177/llm-queue.svg?style=flat-square)](./LICENSE)
+[![Available for hire](https://img.shields.io/badge/available%20for%20hire-senior%20react%20engineer-2ea44f?style=flat-square)](https://asmyshlyaev177.dev)
 
 A single-worker priority queue for a **local LLM** (Ollama), exposed as an
 **OpenAI-compatible HTTP service** so multiple processes share one serialized
@@ -181,6 +182,28 @@ pnpm build                   # tsup → dist (ESM + d.ts)
 Commits follow [Conventional Commits](https://www.conventionalcommits.org/)
 (`feat:`, `fix:`, `chore:` etc …) — release-please uses them to version, generate the
 changelog, and publish to npm on merge to `master`.
+
+## Hire me
+
+I'm **Aleksandr Smyshliaev** — author of this tool. Senior frontend engineer
+(React / Next.js / TypeScript, 8+ years) who also ships AI infrastructure like
+this one, and **available for full-time remote work right now**.
+
+- **Best at** — component libraries, state management, and test suites that
+  survive a refactor. Plus LLM-integrated tooling: local model pipelines,
+  OpenAI-compatible services, agentic workflows.
+- **Also mine** —
+  [react-horizontal-scrolling-menu](https://github.com/asmyshlyaev177/react-horizontal-scrolling-menu)
+  (~84k weekly installs),
+  [state-in-url](https://github.com/asmyshlyaev177/state-in-url) (typed URL
+  state),
+  [test-proxy-recorder](https://github.com/asmyshlyaev177/test-proxy-recorder)
+  (record/replay for Playwright).
+- **Where** — Tbilisi, Georgia (GMT+4), full CET overlap. Registered contractor
+  entity, so B2B engagement needs no employer-of-record setup.
+- **Reach me** — [asmyshlyaev177.dev](https://asmyshlyaev177.dev) ·
+  [asmyshlyaev177@gmail.com](mailto:asmyshlyaev177@gmail.com) ·
+  [LinkedIn](https://linkedin.com/in/asmyshlyaev177) · Telegram @asmyshlyaev177
 
 ## License
 
